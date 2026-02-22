@@ -1,0 +1,33 @@
+{
+  "name": "@yourusername/prashant-package-css",
+  "version": "1.0.0",
+  "description": "A reusable CSS package for projects",
+  "main": "dist/index.css",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "npm run copy:css",
+    "copy:css": "mkdir -p dist && cp src/*.css dist/",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "css",
+    "styles",
+    "reusable"
+  ],
+  "author": "Your Name <your.email@example.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/prashant-package-css"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/prashant-package-css/issues"
+  },
+  "homepage": "https://github.com/yourusername/prashant-package-css#readme"
+}
