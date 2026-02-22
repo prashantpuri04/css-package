@@ -1,5 +1,5 @@
 {
-  "name": "@yourusername/prashant-package-css",
+  "name": "@prashantpuri/prashant-package-css",
   "version": "1.0.0",
   "description": "A reusable CSS package for projects",
   "main": "dist/index.css",
@@ -20,7 +20,7 @@
     "styles",
     "reusable"
   ],
-  "author": "Your Name <your.email@example.com>",
+  "author": "Prashant Puri <prashantpuri04@gmail.com>",
   "license": "MIT",
   "repository": {
     "type": "git",
